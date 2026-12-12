@@ -22,7 +22,7 @@ Como a relação entre frequência e amplitude da passada muda entre marcha reun
 
 | Projeto | O que resolve | Tecnologia |
 |---|---|---|
-| **Gestão de distribuição** | Pedidos, rotas de entrega, pagamentos e produção da equipe de uma distribuidora de cana-de-açúcar, com o app de entregas lendo a planilha de gestão | Google Sheets · app web |
+| **App de entregas** *(repositório privado)* | App de celular do motorista de uma distribuidora de cana-de-açúcar: pedidos, rota do dia com GPS, entregas, pagamentos e fechamento do dia, funcionando mesmo sem sinal e ligado à planilha de gestão | Google Apps Script · JavaScript · Google Planilhas |
 | **HenreanH** | Vendas, estoque e controle de crédito de clientes | React · Firebase Firestore |
 | **Prontuário equino** | Registro longitudinal individual, com seção cadastral fixa e acompanhamento periódico; avaliação de marcha pelos cinco critérios oficiais da ABCCMM | Em estruturação |
 
