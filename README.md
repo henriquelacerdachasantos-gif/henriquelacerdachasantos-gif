@@ -11,6 +11,7 @@ Estou começando na programação. Este perfil registra ferramentas que eu de fa
 ### 🔬 Pesquisa em andamento
 
 **Bases biomecânicas da marcha do Mangalarga Marchador**
+
 Como a relação entre frequência e amplitude da passada muda entre marcha reunida, marcha e marcha alongada no mesmo cavalo, e como a conformação (ângulos, proporções dos membros) se relaciona com o gesto.
 
 - Delineamento de medidas repetidas, com o cavalo como efeito aleatório (modelos de efeitos mistos)
